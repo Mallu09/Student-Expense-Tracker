@@ -1,0 +1,6 @@
+{
+  "name": "Student Expense Tracker",
+  "description": "A modern, responsive student expense tracking dashboard in Indian Rupees (₹) with category analytics, filtering, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
